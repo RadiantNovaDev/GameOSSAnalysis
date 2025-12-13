@@ -1,0 +1,15 @@
+{
+  "config": {
+    "debug": false,
+    "retry": 3,
+    "timeout": 3000
+  },
+  "enabled": true,
+  "name": "MsgPack Demo",
+  "tags": [
+    "demo",
+    "msgpack",
+    "json"
+  ],
+  "version": 1
+}

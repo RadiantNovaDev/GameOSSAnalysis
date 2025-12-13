@@ -1,0 +1,22 @@
+# OSS libraries (exclude from repository)
+# Keep only Demo folders for each library
+
+# QR Code generator
+QR-Code-generator/
+
+# msgpack11
+msgpack11/
+
+# picojson
+picojson/
+
+# json11
+json11/
+
+# But include Demo folders
+!QRdemo/
+!msgpack11Demo/
+!picojsonDemo/
+!json11Demo/
+
+# Base64 is kept (not excluded)

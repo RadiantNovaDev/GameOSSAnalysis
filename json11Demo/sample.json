@@ -1,0 +1,10 @@
+{
+  "name": "Taro Yamada",
+  "age": 30,
+  "email": "yamada@example.com",
+  "hobbies": ["reading", "programming", "music"],
+  "address": {
+    "city": "Tokyo",
+    "zipcode": "100-0001"
+  }
+}
